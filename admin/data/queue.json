@@ -4260,5 +4260,59 @@
     "aiReason": "One-minute clip with no context or substance in the description; unclear what event it shows and under 25K views with minimal informational value.",
     "addedToQueue": "2026-11-20T13:00:28.669Z",
     "status": "rejected"
+  },
+  {
+    "id": "tUnMaqGGjlw",
+    "title": "Karnataka CM DK Shivakumar Travel By Bullet Train In Japan",
+    "channelTitle": "NDTV",
+    "category": "",
+    "aiReason": "Brief 17-second news clip of a politician riding the train; it's a news anchor-style piece with little educational or substantive content and under 10K-quality curation value.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
+  },
+  {
+    "id": "UsUdA6YwxuE",
+    "title": "China's 431 km/h Train Was Winning Until Japan Hit 603 🇯🇵🇨🇳🇮🇩🚄 #countryballs #shorts",
+    "channelTitle": "One Map Left",
+    "category": "",
+    "aiReason": "Countryball meme short that is more entertainment than rail content; 15 seconds with little educational value and some questionable framing of speeds.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
+  },
+  {
+    "id": "fANocg45DRQ",
+    "title": "400 km/h！CR450AF & CR450BF on the Shanghai–Chongqing–Chengdu High‑Speed Railway",
+    "channelTitle": "徐先生",
+    "category": "",
+    "aiReason": "Under 10K-quality curation value: 1-minute clip with no description or context, and the headline claim about CR450 operating on the Shanghai-Chongqing-Chengdu line is unverified and may be misleading.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
+  },
+  {
+    "id": "iC-YNDaJjFM",
+    "title": "The Physics of High-Speed Rail Slipstream and Platform Safety",
+    "channelTitle": "Velocity Eurostar",
+    "category": "",
+    "aiReason": "Only 11 seconds long with minimal depth for an explainer; also has a likely generated/low-effort feel, so it offers little value despite the relevant topic.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
+  },
+  {
+    "id": "ccUYWQRSNwc",
+    "title": "🚨 TEXAS DEMOCRATS WANT HIGH-SPEED RAIL",
+    "channelTitle": "Jeremy Knight - Austin Texas",
+    "category": "",
+    "aiReason": "Sensationalized, ALL-CAPS clickbait framing that invokes 'California rail disaster' rhetoric; more drama than substance. The topic (HB 270) is better covered by the KPRC segment.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
+  },
+  {
+    "id": "Tn66fhtiNAY",
+    "title": "Interim CEO of CA High-Speed Rail responds to project's cash crisis",
+    "channelTitle": "KCRA 3",
+    "category": "",
+    "aiReason": "Short 1:44 local news clip with low views (just over 12K) and little in-depth content; mostly a news soundbite on funding troubles.",
+    "addedToQueue": "2026-11-27T13:00:22.290Z",
+    "status": "rejected"
   }
 ]

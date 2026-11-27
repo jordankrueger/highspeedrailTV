@@ -1,5 +1,61 @@
 [
   {
+    "id": "aNZ27YJqUQM",
+    "title": "India's B28 Indigenous Bullet Train Explained: Features, Squeeze Test, and Cost Goals",
+    "description": "Explains BEML's B28 train for India's Mumbai high-speed rail corridor and why India is shifting toward domestic manufacturing to compete with the cost of Japan's Shinkansen.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "ryS-DLTeglY",
+    "title": "What Happened to the Houston-Dallas Bullet Train? (ENOUGH, Ep. 48)",
+    "description": "KPRC 2 examines a new Texas bill for an I-35 rail line from Dallas to San Antonio and revisits the status of the long-planned Houston-Dallas bullet train.",
+    "category": "advocacy-speeches",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "TZRPpMFfYyI",
+    "title": "How Two Magnets Become a 500 km/h Maglev Train",
+    "description": "A one-minute explainer that builds up from simple repelling magnets to the engineering of a real maglev train capable of 500 km/h.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "BAqjSsUZzQA",
+    "title": "What's Going Wrong With Spain's Railways?",
+    "description": "An in-depth look at Europe's largest high-speed rail network and the safety, maintenance, and management questions raised by a series of accidents in 2026.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "11JbcTd7HS8",
+    "title": "After the Jakarta-Bandung High-Speed Railway: How the Project Changed Lives in Indonesia",
+    "description": "A documentary-style look at Indonesian workers and communities affected by the Jakarta-Bandung high-speed railway, from construction jobs to new skills. Note that it is produced by a Chinese state-affiliated outlet.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "AtFon96vH88",
+    "title": "Riding TEXRail and the DART Silver Line: Europe's Stadler FLIRT Trains in Texas",
+    "description": "A ride-along on two new Dallas-Fort Worth regional rail lines using Stadler FLIRT trainsets, exploring how European-style rail is taking root in Texas.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": "z-GJvCzVjng",
+    "title": "Coin Balance Test on a 350 km/h Chinese Bullet Train",
+    "description": "A quick demonstration of a coin standing upright on a Chinese high-speed train traveling at 350 km/h, illustrating the smoothness of China's HSR track and trainsets.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-11-27"
+  },
+  {
     "id": "nR2dj3AIIKQ",
     "title": "New CEO Discusses the Future of California's High-Speed Rail Project",
     "description": "An interview with CEO Joe Stephenshaw on his vision for the project, including financial management, transparency, and overcoming challenges.",
