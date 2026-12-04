@@ -4314,5 +4314,50 @@
     "aiReason": "Short 1:44 local news clip with low views (just over 12K) and little in-depth content; mostly a news soundbite on funding troubles.",
     "addedToQueue": "2026-11-27T13:00:22.290Z",
     "status": "rejected"
+  },
+  {
+    "id": "aNJa_qWRGPw",
+    "title": "China’s Amazing Railway System 🚄 | The Future of High-Speed Trains! 🇨🇳",
+    "channelTitle": " 𝓓𝓮𝓿𝓮𝓵𝓸𝓹𝓲𝓷𝓰 𝓦𝓸𝓻𝓵𝓭 ▶️ 100 MILLION ",
+    "category": "international-hsr",
+    "aiReason": "21-second low-effort AI-style Shorts with generic hype, no real information or original footage. Channel name uses '100 MILLION' spam branding.",
+    "addedToQueue": "2026-12-04T13:00:26.839Z",
+    "status": "rejected"
+  },
+  {
+    "id": "U7PmThiL4y4",
+    "title": "How India Built Its Own 174 MPH Bullet Train for Half the Price",
+    "channelTitle": "Bradford Manning",
+    "category": "international-hsr",
+    "aiReason": "Short, likely auto-generated or AI-narrated content with sensational 'half the price' framing and very specific unverifiable figures. Overlaps with the better Firstpost video on the same topic.",
+    "addedToQueue": "2026-12-04T13:00:26.839Z",
+    "status": "rejected"
+  },
+  {
+    "id": "ZcTNszMzEs0",
+    "title": "Japan vs China: Who Is Winning the High-Speed Rail Race?#facts #trending #shorts",
+    "channelTitle": "IMRAN FACTS ZONE",
+    "category": "international-hsr",
+    "aiReason": "Generic 43-second facts Shorts with trending hashtags and low depth; adds little beyond common talking points and the rivalry framing is clickbait-style.",
+    "addedToQueue": "2026-12-04T13:00:26.839Z",
+    "status": "rejected"
+  },
+  {
+    "id": "QkMqVfjoDeY",
+    "title": "New California High Speed Rail CEO Speaks!",
+    "channelTitle": "Lucid Stew",
+    "category": "construction-progress",
+    "aiReason": "Only a 1.5-minute clip of a local news interview, essentially a news anchor segment with little original analysis, and under the 10K views threshold is not an issue but the content is thin.",
+    "addedToQueue": "2026-12-04T13:00:26.839Z",
+    "status": "rejected"
+  },
+  {
+    "id": "IX6HGXktd_g",
+    "title": "China And Japan's Bullet Trains Are Changing the Future of Travel! #shorts #trending",
+    "channelTitle": "Shadow-Facts Ruhul",
+    "category": "international-hsr",
+    "aiReason": "Generic 30-second Shorts with trending hashtags, no substantive content, low-effort and likely reused footage; also falls just above the view threshold but quality is poor.",
+    "addedToQueue": "2026-12-04T13:00:26.839Z",
+    "status": "rejected"
   }
 ]
