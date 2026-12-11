@@ -3,6 +3,18 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({"src/css": "css"});
   eleventyConfig.addPassthroughCopy({"src/images": "images"});
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
+  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
+
+  // Browser error reporting: bundle src/lib/error-reporting.mjs into _site/js. The Sentry SDK
+  // becomes a separate chunk loaded only on the first error. GLITCHTIP_DSN is a Pages build
+  // variable (production only); without it the script does nothing.
+  eleventyConfig.on("eleventy.after", () => require("esbuild").build({
+    entryPoints: ["src/lib/error-reporting.mjs"],
+    bundle: true, splitting: true, format: "esm", minify: true,
+    outdir: "_site/js",
+    define: { GLITCHTIP_DSN: JSON.stringify(process.env.GLITCHTIP_DSN || "") },
+    logLevel: "warning",
+  }));
   eleventyConfig.addPassthroughCopy({ "src/site.webmanifest": "site.webmanifest" });
   eleventyConfig.addPassthroughCopy({ "src/images/favicon.ico": "favicon.ico" });
   eleventyConfig.addPassthroughCopy({ "src/images/apple-touch-icon.png": "apple-touch-icon.png" });
