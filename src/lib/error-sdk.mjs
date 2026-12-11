@@ -1,10 +1,5 @@
 // Loaded on demand by error-reporting.js. Named imports keep the bundle to the errors-only parts.
-import {
-  init,
-  captureException,
-  linkedErrorsIntegration,
-  dedupeIntegration,
-} from '@sentry/browser'
+import { init, captureException, linkedErrorsIntegration, dedupeIntegration } from '@sentry/browser';
 
 export function initSdk(dsn, scrub) {
   init({
@@ -13,6 +8,6 @@ export function initSdk(dsn, scrub) {
     integrations: [linkedErrorsIntegration(), dedupeIntegration()],
     sendDefaultPii: false,
     beforeSend: (event) => scrub(event),
-  })
-  return captureException
+  });
+  return captureException;
 }
