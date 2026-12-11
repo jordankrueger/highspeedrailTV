@@ -1,5 +1,69 @@
 [
   {
+    "id": "i9n27Y7b_IM",
+    "title": "Business Class on China's Fuxing High-Speed Train: Beijing to Qingdao",
+    "description": "A ride review of business class on a Fuxing high-speed train from Beijing to Qingdao, covering the seats, service, and food onboard.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "P8UMYGwT4s8",
+    "title": "Brightline West: Cost, Funding, and Route Challenges of the Las Vegas High-Speed Line",
+    "description": "A detailed look at Brightline West's rising cost, pending federal loan, and Rancho Cucamonga terminus, tracing the project's finances and history.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "1l0V9w8CJPA",
+    "title": "Riding China's Beijing-Shanghai Bullet Train for the First Time",
+    "description": "A first-time travelers' account of riding the Beijing-Shanghai high-speed line, covering the train interior, boarding experience, and first impressions of China's rail system.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "4dY6FpZHPts",
+    "title": "How Bullet Trains Stay on the Track at 300 km/h",
+    "description": "A concise, well-sourced explanation of conical wheels, hunting oscillation, yaw dampers, and the other engineering that keeps high-speed trains stable.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "WHDnClehkd4",
+    "title": "Riding China's Self-Driving CR400BF-C Fuxing Bullet Train in a Private Suite",
+    "description": "A first-person ride on the CR400BF-C Fuxing, the first high-speed train capable of GoA2 automated driving at up to 350 km/h, covering the onboard experience and the technology behind it.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "FLtXOdRh86o",
+    "title": "How Shinkansen Earthquake Detection Stops Trains Automatically",
+    "description": "A brief explainer on how Japan's Shinkansen uses early earthquake detection to automatically brake trains before strong shaking arrives.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "C-2f1vGDvcQ",
+    "title": "Shinkansen E5 in Red Livery Begins Trials for India's Mumbai-Ahmedabad Line",
+    "description": "A short look at the newly painted E5 Shinkansen undergoing trials in Japan ahead of its planned arrival in India for the Mumbai-Ahmedabad high-speed rail project.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "x-dU3vtz_0w",
+    "title": "How Japan's L0 Series SCMaglev Works",
+    "description": "A short explainer on how Japan's L0 Series SCMaglev floats above its guideway using superconducting magnets and linear synchronous motors, and how it reached 603 km/h in testing.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
     "id": "jOXnOLJzKZ8",
     "title": "Stew's High Speed Rail News: December 2026",
     "description": "A monthly review of North American high-speed rail news, including Amtrak records, new Northeast Corridor trainsets, Brightline flooding issues, and California High Speed Rail's challenges.",

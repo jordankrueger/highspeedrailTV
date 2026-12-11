@@ -4359,5 +4359,68 @@
     "aiReason": "Generic 30-second Shorts with trending hashtags, no substantive content, low-effort and likely reused footage; also falls just above the view threshold but quality is poor.",
     "addedToQueue": "2026-12-04T13:00:26.839Z",
     "status": "rejected"
+  },
+  {
+    "id": "9Xy7ViHrs8E",
+    "title": "THE FASTEST TRAIN HAS ALREADY AMAZED THE WHOLE WORLD! 🚄🔥 #China #AmazingFacts",
+    "channelTitle": "FactBlitz",
+    "category": "international-hsr",
+    "aiReason": "Clickbait-style Shorts listicle with minimal substance; the title makes exaggerated claims and the description offers little real information.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "x-wZza5uj4Q",
+    "title": "WHY CHINA HAS BULLET TRAINS BUT INDIA DOESN'T!",
+    "channelTitle": "Prabhjot Speaks",
+    "category": "international-hsr",
+    "aiReason": "Clickbait-framed Short with a provocative title. It mixes CR450 news with a vague India comparison, giving little real analysis of why India has no bullet train yet.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "Z1m1trSrrmY",
+    "title": "Japan's E5 Shinkansen Is Coming to India! Red Bullet Train Begins Speed Trials #shorts",
+    "channelTitle": "Truth On Track",
+    "category": "international-hsr",
+    "aiReason": "An 18-second Short that duplicates the E5 India story already covered by a better video, with little substance.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "XkG70cLZnjw",
+    "title": "Bullet Train Braking Explained ⚡🚄 | How Trains Generate Electricity While Braking",
+    "channelTitle": "engineering_adda_11",
+    "category": "explainers",
+    "aiReason": "Only 8 seconds long, too brief to provide real educational value despite the relevant topic.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "ndS6aYMlNz0",
+    "title": "China Unveils World's Fastest 400 km/h Train as CR450 Breaks New Speed Records| DRM News | AI119",
+    "channelTitle": "DRM News",
+    "category": "international-hsr",
+    "aiReason": "Short news-style clip that reads like a news summary and duplicates the CR450 story, with little original content.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "HSgtFgkUNEY",
+    "title": "How Do Trains Change Tracks Without Steering? 🚆 | Railway Engineering Explained",
+    "channelTitle": "Technovax",
+    "category": "explainers",
+    "aiReason": "A 19-second Short about basic conventional track switches. Too brief and not high-speed-specific, so it adds little value.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
+  },
+  {
+    "id": "GCPAYQUYBUM",
+    "title": "400km/h! Meet China’s next high-speed train",
+    "channelTitle": "CGTN Europe",
+    "category": "international-hsr",
+    "aiReason": "Under 10K views is not the issue, but this 32-second news-style clip is a brief teleprompter-style summary that duplicates other CR450 coverage and adds little depth, and its view count is low.",
+    "addedToQueue": "2026-12-11T13:00:24.393Z",
+    "status": "rejected"
   }
 ]
