@@ -1,5 +1,117 @@
 [
   {
+    "id": "1lAi9kW8gFs",
+    "title": "California Is Building America's First True High-Speed Railway",
+    "description": "A short overview of California HSR progress, including 119 miles under construction, the Hanford Viaduct, first track laying, and the 2033 Merced to Bakersfield target.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "VQdMBNOiHPs",
+    "title": "Debunking Common Claims About China's High-Speed Rail",
+    "description": "A rider with extensive European and North American rail experience compares China's bullet trains to other systems and addresses criticism of how the network was built.",
+    "category": "myth-busting",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "i9LKx1SNuZM",
+    "title": "Imagining High-Speed Rail from Raleigh to Jacksonville",
+    "description": "Part of the FRA Corridors series, this video envisions true high-speed rail linking Raleigh to Jacksonville and extending toward a Boston-to-Miami spine.",
+    "category": "advocacy-speeches",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "LADANPbW7QM",
+    "title": "Installing Concrete Ties Near Wasco on California High-Speed Rail",
+    "description": "Official footage of workers installing concrete ties at the Authority's Railhead Site near Wasco, part of track construction on the nation's first high-speed rail system.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "VtEzSCfb8fk",
+    "title": "New Activity Along the California High-Speed Rail Right of Way",
+    "description": "A short update showing recent track-related activity on the California High-Speed Rail corridor in the Central Valley.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "bksnSoBTtpQ",
+    "title": "The Story of Japan's First Bullet Train in 1964",
+    "description": "A brief history of the Tokaido Shinkansen, including its financing, cost overruns, and the leaders who built it but weren't invited to the opening.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "voTXFHmnNH0",
+    "title": "How Japan Protects Bullet Trains from Ice",
+    "description": "A quick explainer on the water sprinkler systems used to melt ice buildup on Shinkansen wheels and windows in snowy regions.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "5OE-Pmqk2kU",
+    "title": "Riding France's New TGV M from Paris to Nice at 320 km/h",
+    "description": "A full six-hour review of SNCF's newest-generation TGV M, covering the onboard experience and where it falls short of expectations.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "sxCE0W6u98g",
+    "title": "Why Japan Painted a Shinkansen E5 Red for India's Bullet Train Tests",
+    "description": "A short 3D-animated explainer on the custom E5 test train and how it will be validated for India's heat, dust, tunnels, and seismic conditions ahead of the Mumbai–Ahmedabad line.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "xvNjF6XpiZk",
+    "title": "Traveling from Austin to Dallas by Train",
+    "description": "A short first-person look at making the Austin to Dallas trip by rail, relevant to ongoing interest in Texas intercity passenger rail.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "hoXN12Cr1co",
+    "title": "Malaysia's East Coast Rail Link Opens Its First Phase",
+    "description": "CNA covers the maiden trip on the first 523km phase of Malaysia's East Coast Rail Link, built with China, and what the full 665km line will connect.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "rpAxB52pxBA",
+    "title": "Riding Spain's Talgo Avril High-Speed Train from Madrid to Vigo",
+    "description": "A detailed first-person review of Renfe's newest high-speed train, covering seating, ride quality at 300 km/h, and reported technical issues across classes.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "ZwL8UJ9ra4Q",
+    "title": "Why Does the Train's Overhead Wire Zigzag?",
+    "description": "A concise explainer on catenary design, pantographs, tensioning, and contact strips, showing how engineers keep high-speed trains powered at 25,000 volts.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
+    "id": "vDWv0OmpOoA",
+    "title": "Why India's Bullet Train Project Is Moving Beyond Its Original Japan Plan",
+    "description": "Explains how India's Mumbai–Ahmedabad bullet train shifted from Japanese Shinkansen technology toward the domestic B28 trainset and European ETCS signalling. Useful context on procurement and cost challenges.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-18"
+  },
+  {
     "id": "i9n27Y7b_IM",
     "title": "Business Class on China's Fuxing High-Speed Train: Beijing to Qingdao",
     "description": "A ride review of business class on a Fuxing high-speed train from Beijing to Qingdao, covering the seats, service, and food onboard.",

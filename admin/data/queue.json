@@ -4422,5 +4422,23 @@
     "aiReason": "Under 10K views is not the issue, but this 32-second news-style clip is a brief teleprompter-style summary that duplicates other CR450 coverage and adds little depth, and its view count is low.",
     "addedToQueue": "2026-12-11T13:00:24.393Z",
     "status": "rejected"
+  },
+  {
+    "id": "818uckFL2OA",
+    "title": "China’s 603 km/h Train Looks Like It’s Racing a Plane #ChinaHighSpeedRail #ChinaRailway",
+    "channelTitle": "World Inside Out ",
+    "category": "international-hsr",
+    "aiReason": "Very short clip with no substantive information; the 603 km/h claim relates to maglev/test runs and the video offers no context or explanation.",
+    "addedToQueue": "2026-12-18T13:00:28.363Z",
+    "status": "rejected"
+  },
+  {
+    "id": "Kgh2gMtqjqM",
+    "title": "😱 Chinese Train Coach Suspension #viral #shorts #china #chinese #train #railway #trending",
+    "channelTitle": "Swaroop Studio ",
+    "category": "international-hsr",
+    "aiReason": "Under 10K threshold isn't the issue, but this 12-second viral clip has no context, explanation, or educational value.",
+    "addedToQueue": "2026-12-18T13:00:28.363Z",
+    "status": "rejected"
   }
 ]
