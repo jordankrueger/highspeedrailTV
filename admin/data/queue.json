@@ -4440,5 +4440,59 @@
     "aiReason": "Under 10K threshold isn't the issue, but this 12-second viral clip has no context, explanation, or educational value.",
     "addedToQueue": "2026-12-18T13:00:28.363Z",
     "status": "rejected"
+  },
+  {
+    "id": "d-iFh7EWW20",
+    "title": "Which High-Speed Train Is Actually Fastest? 🚄💨 #Shorts #railfandepot #railcars",
+    "channelTitle": "LoopStix",
+    "category": "international-hsr",
+    "aiReason": "Low-effort Short with spammy unrelated BMW hashtags and no educational content, just a 'pick your favorite' engagement bait.",
+    "addedToQueue": "2026-12-25T13:00:31.628Z",
+    "status": "rejected"
+  },
+  {
+    "id": "0VD0t-6FqLc",
+    "title": "Gov. Gavin Newsom Says California High-Speed Rail Is 'Finally Laying Track’",
+    "channelTitle": "Forbes Breaking News",
+    "category": "construction-progress",
+    "aiReason": "Mainstream news clip of a politician speaking; duplicative of the Authority's own, more informative track-laying videos.",
+    "addedToQueue": "2026-12-25T13:00:31.628Z",
+    "status": "rejected"
+  },
+  {
+    "id": "lDv8CB19uYc",
+    "title": "The Secret Behind a Smooth 200 MPH Train Ride#HighSpeedRail #RailwayEngineering #TrainTechnology",
+    "channelTitle": "Wieone",
+    "category": "explainers",
+    "aiReason": "Very short clip with no description, no substantive explanation, and vague clickbait framing.",
+    "addedToQueue": "2026-12-25T13:00:31.629Z",
+    "status": "rejected"
+  },
+  {
+    "id": "Ts50TKjnU3M",
+    "title": "Japan vs China: Who Really Rules the Bullet Train World? 🤯 | #Shorts",
+    "channelTitle": "Aj Smart Facts ",
+    "category": "international-hsr",
+    "aiReason": "Clickbait Short with superficial 'who rules' framing and little depth.",
+    "addedToQueue": "2026-12-25T13:00:31.629Z",
+    "status": "rejected"
+  },
+  {
+    "id": "2J-WluPFTZ8",
+    "title": "Contractors report high-speed rail won't lay tracks this year",
+    "channelTitle": "KGET News",
+    "category": "construction-progress",
+    "aiReason": "Under 50 seconds, thin news-anchor segment with no substantive detail, and conflicts with the Authority's own track-laying announcements.",
+    "addedToQueue": "2026-12-25T13:00:31.629Z",
+    "status": "rejected"
+  },
+  {
+    "id": "otlVlI9EQm4",
+    "title": "California high-speed rail seeks new partner as project faces oversight scrutiny",
+    "channelTitle": "ABC10",
+    "category": "construction-progress",
+    "aiReason": "Brief news-anchor style report on procurement/oversight with only 10K views; little visual or educational value.",
+    "addedToQueue": "2026-12-25T13:00:31.629Z",
+    "status": "rejected"
   }
 ]

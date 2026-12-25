@@ -1,5 +1,125 @@
 [
   {
+    "id": "GKIdVeeOLHI",
+    "title": "Brightline's Bankruptcy: Why Is It So Hard to Build Fast Trains in America?",
+    "description": "A financial breakdown of how Brightline, with record ridership of 3.1 million in 2025, ended up filing for bankruptcy under a $7.1 billion debt load, and what it means for US passenger rail.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "hBfg6Fx7qak",
+    "title": "California High-Speed Rail CP-1 Construction Recap: Fresno Structures Nearing Completion",
+    "description": "A year-end recap of Construction Package 1 progress around Fresno, including grade separations at Shaw, Herndon, and McKinley and trench work at SR-180 and Jensen Ave.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "gA2M_BCPXOs",
+    "title": "Downtown Fresno Businesses Weigh Impact of High-Speed Rail Construction",
+    "description": "Local coverage of how ongoing high-speed rail work and an upcoming permanent railroad crossing closure are affecting downtown Fresno businesses.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "I5BRwQx6gJY",
+    "title": "California High-Speed Rail 2026 Year in Review",
+    "description": "A quick explainer on what happened with California High-Speed Rail in 2026 and where the project stands now, drawn from an interview with Governor Gavin Newsom.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "PO9RJNmCl28",
+    "title": "The TGV M: France's New Generation High-Speed Train Enters Service",
+    "description": "A detailed look at the TGV M (Avelia Horizon), from its first Paris-Marseille service to its clean-sheet design, ninth passenger car, and roughly 20 percent lower energy use.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "StAD_O8rXrU",
+    "title": "4,000 Workers Complete Nanjing Railway Upgrade in 7 Hours",
+    "description": "CGTN reports on a coordinated overnight operation covering track connections, signaling, and overhead electrical work as part of upgrades at Nanjing and Nanjing North stations.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "iXPOupMkNc8",
+    "title": "Leaked Alto High-Speed Rail Map Refinements",
+    "description": "A quick look at leaked route refinements for Canada's Alto high-speed rail project, reported by a Quebec publication ahead of the official release.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "eMHCzuIbj2E",
+    "title": "France's TGV M and the Future of European High-Speed Rail",
+    "description": "A look at Alstom's double-decker TGV M (Avelia Horizon) and the Lyon-Turin Mont Cenis Base Tunnel as part of Europe's broader high-speed and sleeper rail revival.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "TGxmsCkgimI",
+    "title": "The Schienenzeppelin: The Propeller-Driven Train That Set a 1931 Speed Record",
+    "description": "A quick animated history of Franz Kruckenberg's propeller-powered rail zeppelin, which hit 230 km/h in 1931, and the practical flaws that kept the design from catching on.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "SxfaV3C9WGg",
+    "title": "China's CR450: Engineering a 400 km/h Bullet Train for Daily Service",
+    "description": "Explores how China developed the CR450 and why sustaining 400 km/h in everyday operation is much harder than setting a record, with comparisons to the Shinkansen, Fuxing, and maglev systems.",
+    "category": "international-hsr",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "jUKeo7xcRDM",
+    "title": "Inside the Track-Laying Process for California High-Speed Rail",
+    "description": "An animation showing how specialized materials and advanced rail technology come together to build the track for America's first true high-speed rail system.",
+    "category": "explainers",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "X4fc5wibDCs",
+    "title": "Track Laying Begins for California High-Speed Rail",
+    "description": "Official footage of the first phases of track laying on California's high-speed rail project, the biggest construction milestone yet for the program.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "rgyrZiufuyI",
+    "title": "Will 2027 Be the Year for Brightline West?",
+    "description": "An overview and timeline of Brightline West's two-decade history, its delays and current funding challenges, and predictions for what comes next.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "jpwJH-mJCgQ",
+    "title": "London to Manchester in First Class on Avanti West Coast's Pendolino",
+    "description": "A first-person ride on Britain's last active tilting train, covering the Euston lounge, onboard service, and how the Pendolino's tilting system allows higher speeds through curves.",
+    "category": "rides-tours",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
+    "id": "S9ja8_52jag",
+    "title": "Building a 165-Meter High Pier on the Yifu High-Speed Railway's Caijiagou Bridge",
+    "description": "Short on-site footage of the extreme high-pier construction of the Caijiagou Extra Large Bridge in Chongqing, part of China's Yifu High-Speed Railway. A striking look at the scale of mountain-region HSR engineering.",
+    "category": "construction-progress",
+    "featured": false,
+    "dateAdded": "2026-12-25"
+  },
+  {
     "id": "1lAi9kW8gFs",
     "title": "California Is Building America's First True High-Speed Railway",
     "description": "A short overview of California HSR progress, including 119 miles under construction, the Hanford Viaduct, first track laying, and the 2033 Merced to Bakersfield target.",
